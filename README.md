@@ -6,7 +6,7 @@
 
 ### Turn your idea into an editable Minecraft Java mod project.
 
-[![Join the cvluis Village Discord](https://img.shields.io/badge/Discord-Join%20cvluis%20Village-3744B5?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/TbBAy78t2a)
+[![Join the cvluis Village Discord](https://img.shields.io/badge/Discord-Join%20cvluis%20Village-3744B5?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/villagehall)
 
 [![Release](https://img.shields.io/github/v/release/cvvluis/minecraft-mod-studio?style=flat-square&color=c6ff4a&label=release&include_prereleases)](https://github.com/cvvluis/minecraft-mod-studio/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-setup%20%2B%20portable-15263b?style=flat-square&logo=windows)](https://github.com/cvvluis/minecraft-mod-studio/releases/latest)
